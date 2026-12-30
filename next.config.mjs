@@ -8,7 +8,7 @@ const withMDX = mdx({
 const isProd = process.env.NODE_ENV === 'production';
 
 // Check if using custom domain (no basePath needed) or GitHub Pages subdirectory
-const useCustomDomain = true; // Set to true when using custom domain like devhimanshu.space
+const useCustomDomain = true; // Set to true when using custom domain like himanshubuilds.dev
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
